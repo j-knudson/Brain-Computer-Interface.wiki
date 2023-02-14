@@ -4,7 +4,7 @@ This is a repository for the CS475 Brain Robotics Repository Team 3 (formerly te
 
 
 # Deployment Details: 
-* ## Server Setup Basics
+* ## 
 
 
 
