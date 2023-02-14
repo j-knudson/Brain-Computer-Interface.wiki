@@ -1,5 +1,5 @@
 # Deployment
-Create a VPS on your service of choice. GCP, Linode, Ionos, etc 
+Create a VPS on your service of choice: GCP, Azure, AWS, Linode, Ionos, etc 
 
 L  --> Alma Linux <br /> 
 A  --> Nginx  <br /> 
