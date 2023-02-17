@@ -6,5 +6,7 @@ This is a repository for the CS475 Brain Robotics Repository Team 3 (formerly te
 # Deployment Details: 
 * ## [Server Setup Basics](https://github.com/j-knudson/Brain-Computer-Interface/wiki/Deployment:-Server-Setup)
 
+* ## [Install MicroK8s](https://github.com/j-knudson/Brain-Computer-Interface/wiki/Install-Kubernetes)
+
 
 
