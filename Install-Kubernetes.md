@@ -1,6 +1,7 @@
 # Helpful links
 https://kubernetes.io/docs/tasks/tools/
 https://computingforgeeks.com/install-microk8s-on-rocky-almalinux/
+https://microk8s.io/docs
 
 
 # Steps
