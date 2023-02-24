@@ -35,11 +35,13 @@ https://www.cyberciti.biz/faq/restarting-ntp-service-on-linux/
 
 ## Script Automation: 
 
-   ### Weekly Automation 
-
 In terminal RUN:        
     
     sudo crontab -e 
+
+   ### Weekly Automation 
+
+
 
 Append to the bottom of the cron file:  
  
