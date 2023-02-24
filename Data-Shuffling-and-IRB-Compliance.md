@@ -35,6 +35,8 @@ https://www.cyberciti.biz/faq/restarting-ntp-service-on-linux/
 
 ## Script Automation: 
 
+The script can be configured to run automatically. Our projects desired settings are to choose between running weekly or every 30 seconds. In both cases, you edit using crontab. 
+
 In terminal RUN:        
     
     sudo crontab -e 
