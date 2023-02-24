@@ -1,0 +1,54 @@
+# Brain Wave Data Handling
+
+Data generated from the BCI device is considered a donation and falls under purview of the IRB. For privacy reasons, we randomize the file names and creation time stamps of the brain wave files, so the data cannot be linked to the person from whom it was donated. 
+
+## Script Details 
+
+This code is located in the folder `scripts`
+
+### Sorting and Renaming
+The script is named paired_file_shuffler.sh, and is a patch from initial work by Henry Marty. The script requires two inputs 
+`path to left directory` and `path to right directory` These arguments must be passed in order, because the script renames the files in the first argument `Left<Random Number N>` and the second argument `Right<Random Number N>`   
+
+Both the left and right directories must have an equal number of files, or the script will assume there is unpaired data and exit with an error message. 
+The script sorts each directory alphanumerically before randomly assigning a new filename. It has no way of knowing the correct pair-mate for each file, so it requires the data in each directory is already named to match its pair in the other directory. 
+
+The first alphanumeric filename in the `Left` directory needs to be the Left-Hand Pair for the first alphanumeric filename in the `Right` directory which is the corresponding Right-Hand Pair file. And this must be true for all paired files in the Left and Right directories. 
+
+As an example in the screenshot below, all `Number` files in the `Left` directory pair with the alphabetical ordering of the `Letter` files in the `Right` directory, and the filenames for the Left/Right pairs correctly sort in order. 
+
+ 
+![Paired_Directory_Example](https://user-images.githubusercontent.com/71792574/221229957-9ef191a3-d518-4f1f-8cb2-13dd2ba8b2a0.png)
+### Time Stamp
+
+## Script Operation Instructions 
+   
+   ### Single Command 
+      RUN: <path>paired_file_shuffler.sh <path to left data> <path to right data> 
+
+## Script Automation: 
+
+   ### Weekly Automation 
+
+In terminal RUN:        
+    
+    sudo crontab -e 
+
+Append to the bottom of the cron file:  
+ 
+      0 0 * * 0 <path to paired_file_shuffler.sh> <path_to left_data> <path_to_right_data> 
+
+### Run Every 30 Seconds 
+
+Append to the bottom of the cron file:  
+
+      * * * * * <path to paired_file_shuffler.sh> <path_to left_data> <path_to_right_data> 
+      * * * * * sleep 30; <path to paired_file_shuffler.sh> <path_to left_data> <path_to_right_data> 
+
+
+
+ ## Examples
+ This bottom of this image shows the crontab log, opened with `crontab -l` set to run every 30 seconds. Replace these two commands or add the weekly command to implement a weekly shuffle. Editing of crontab is done with `crontab -e` 
+
+         
+![crontab example](https://user-images.githubusercontent.com/71792574/221225053-26a143db-695e-4c44-9c64-feeed3f3a218.png)
