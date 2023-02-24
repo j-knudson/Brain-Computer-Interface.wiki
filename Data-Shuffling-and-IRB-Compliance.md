@@ -21,6 +21,13 @@ As an example in the screenshot below, all `Number` files in the `Left` director
 ![Paired_Directory_Example](https://user-images.githubusercontent.com/71792574/221229957-9ef191a3-d518-4f1f-8cb2-13dd2ba8b2a0.png)
 ### Time Stamp
 
+Each file is given a random file creation date, so that data donations can't be linked to individual donation dates. The script selects a random date within the last ten days, stops the automatic time syncing from the OS, calls the name randomizing script which generates a random name and creation date, and then resumes the time syncing. 
+
+There are two sets of time syncing controls in the script. Debian uses `timedatectl` and cron commands. RHEL uses `systemctl` and cronyd
+
+If you are using a different distro, this article may help you find the appropriate commands: 
+https://www.cyberciti.biz/faq/restarting-ntp-service-on-linux/
+
 ## Script Operation Instructions 
    
    ### Single Command 
