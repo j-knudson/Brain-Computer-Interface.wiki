@@ -59,6 +59,13 @@ Append to the bottom of the cron file:
 
 
  ## Examples
+ This shows how to enter the command for a single use. Entering the script to run in in crontab will function similarly. Highlighted in white shows the command entered from a terminal in the location of the script. The `left` and `right` directories to be randomized are located inside the subdirecctory `data_test` 
+
+![single_run_command](https://user-images.githubusercontent.com/71792574/221260267-8b4c1102-b48d-4337-90ee-fa8f3cde0a32.png)
+
+
+
+
  This bottom of this image shows the crontab log, opened with `crontab -l` set to run every 30 seconds. Replace these two commands or add the weekly command to implement a weekly shuffle. Editing of crontab is done with `crontab -e` 
 
          
