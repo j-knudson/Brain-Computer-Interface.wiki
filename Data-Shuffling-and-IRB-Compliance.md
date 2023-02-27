@@ -35,7 +35,7 @@ https://www.cyberciti.biz/faq/restarting-ntp-service-on-linux/
 RUN:  
 
        <path>paired_file_shuffler.sh <path to left data> <path to right data>  
-E.G.:  
+E.G. 
 
        ./paired_file_shuffler.sh data/left data/right 
        
