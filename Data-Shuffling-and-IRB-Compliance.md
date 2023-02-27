@@ -31,7 +31,9 @@ https://www.cyberciti.biz/faq/restarting-ntp-service-on-linux/
 ## Script Operation Instructions 
    
    ### Single Command 
+
 RUN:  
+
        <path>paired_file_shuffler.sh <path to left data> <path to right data> 
 
 ## Script Automation: 
