@@ -10,7 +10,7 @@ P  --> Rust  <br />
 ## Server Setup Basic Steps  
 
 ### Create User
-    user add {username}
+    useradd {username}
     passwd {desired passwd} 
 ### SSH Key For user 
  From local Linux machine check if you will overwrite existing ssh key <br /> 
